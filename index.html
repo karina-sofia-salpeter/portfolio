@@ -211,6 +211,12 @@
   .project.wide{grid-column:1/-1;flex-direction:row}
   @media (min-width:901px){.services .service:last-child:nth-child(3n+1){grid-column:1/-1}}
   .project.static{cursor:default!important;transform:none!important}
+  .linkcard .cover{display:block;text-decoration:none}
+  .linkcard .cover .shot{filter:brightness(.9)}
+  .project.linkcard:hover .cover .shot{transform:scale(1.04);filter:brightness(1)}
+  .linkcard .visit{position:absolute;z-index:2;right:16px;bottom:16px;background:#F3ECE2;color:#531B24;font-weight:700;font-size:.85rem;padding:10px 16px;border-radius:999px}
+  .visit-btn{display:inline-block;align-self:flex-start;margin:4px 0 14px;background:#F3ECE2;color:#531B24!important;font-weight:700;font-size:.9rem;padding:11px 18px;border-radius:999px;text-decoration:none}
+  .visit-btn:hover{background:#fff}
   #contenido .project.static:hover{box-shadow:none;border-color:#7A3A42}
   .project .cover.dentsu-cover{aspect-ratio:auto!important}
   .dentsu-cover{background:linear-gradient(135deg,#6A2931,#2A0C12)!important;place-items:stretch!important}
@@ -635,14 +641,15 @@
           <div class="tags"><span>Guion</span><span>Filmación</span><span>Edición</span><span>Publicidad</span></div>
         </div>
       </article>
-      <article tabindex="0" role="button" aria-haspopup="dialog" class="project wide rv" id="p-tagfind">
-        <div class="cover"><span class="lbl">Web + e-commerce</span><span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#F3ECE2"><path d="M7 4.5v15l13-7.5z"/></svg></span><span class="expand" aria-hidden="true">+</span><div class="mock"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <article class="project wide static linkcard rv" id="p-tagfind">
+        <a class="cover" href="https://www.tagfindlocalizador.com" target="_blank" rel="noopener" aria-label="Visitar la web de TagFind"><img class="shot" src="media/tagfind/portada.jpg" alt="Captura de la web de TagFind"><span class="lbl">Web + e-commerce</span><span class="visit">Visitar la web ↗</span></a>
         <div class="body">
           <div class="who">
             <div class="who-brand"><span class="k">Marca</span><h3 class="brand">TagFind</h3><a class="handle" href="https://www.tagfindlocalizador.com" target="_blank" rel="noopener">tagfindlocalizador.com</a></div>
             <div class="who-role"><span class="k">Mi rol</span><span class="role-chip">Web + e-commerce</span></div>
           </div>
           <p>Marca que vende tags localizadores Bluetooth para llaves, valijas y mascotas. Creé su sitio web y e-commerce: el tráfico pago en redes sociales lleva a los usuarios a la web, donde eligen su pack, calculan el envío y compran en un checkout propio con Mercado Pago o transferencia. La web suma reseñas de compradores verificados para generar confianza y captura emails para el email marketing con Klaviyo. Además integré el píxel de Meta para medir las campañas, y la publiqué con GitHub y Cloudflare.</p>
+          <a class="visit-btn" href="https://www.tagfindlocalizador.com" target="_blank" rel="noopener">Visitar tagfindlocalizador.com ↗</a>
           <div class="tags"><span>Diseño web</span><span>E-commerce</span><span>Checkout</span><span>Reseñas</span><span>Email marketing</span><span>Klaviyo</span><span>Tráfico pago</span><span>Píxel de Meta</span></div>
         </div>
       </article>

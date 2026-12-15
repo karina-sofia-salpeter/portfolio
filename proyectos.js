@@ -21,17 +21,6 @@
   PORTADAS: la imagen que se ve en la tarjeta antes de tocarla (más abajo, PROYECTOS_PORTADAS).
 */
 window.PROYECTOS_MEDIA = {
-  tagfind: [
-    "media/tagfind/web-desktop.jpg",
-    "media/tagfind/hero.jpg",
-    "media/tagfind/como-funciona.jpg",
-    "media/tagfind/beneficios.jpg",
-    "media/tagfind/caracteristicas.jpg",
-    "media/tagfind/pack.jpg",
-    "media/tagfind/cart.jpg",
-    "media/tagfind/confianza.jpg",
-    "media/tagfind/faq.jpg",
-  ],
   primerprecio: [
     { src: "media/primerprecio/frena.mp4", poster: "media/primerprecio/frena.jpg" },
     { src: "media/primerprecio/azucar.mp4", poster: "media/primerprecio/azucar.jpg" },
@@ -190,7 +179,6 @@ window.PROYECTOS_MEDIA = {
 };
 
 window.PROYECTOS_PORTADAS = {
-  tagfind: "media/tagfind/portada.jpg",
   arcoiris: "media/arcoiris/portada.jpg",
   distribuidora: "media/icano/portada.jpg",
   "770import": "media/770import/portada.jpg",
